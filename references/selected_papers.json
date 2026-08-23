@@ -1,0 +1,45 @@
+[
+  {
+    "id": "W2006172948",
+    "title": "When People's Judgments of Learning (JOLs) are Extremely Accurate at Predicting Subsequent Recall: The Delayed-JOL Effect",
+    "authors": ["Thomas O. Nelson", "John Dunlosky"],
+    "year": 1991,
+    "journal": "Psychological Science",
+    "doi_or_url": "https://doi.org/10.1111/j.1467-9280.1991.tb00147.x",
+    "citation_count": 586,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": ["task_workflow", "immediate_delayed_design", "jol_scale", "calibration", "resolution"],
+    "parameter_bindings": {"study_rate_s": 8, "jol_values": [0, 20, 40, 60, 80, 100], "scored_pairs": 60, "practice_pairs": 6, "blocks": 2},
+    "notes": "Open author-accessible copy: https://pdf.retrievalpractice.org/metacognition/13_Nelson_Dunlosky_1991.pdf. Citation count from OpenAlex on 2026-08-23."
+  },
+  {
+    "id": "W2091832534",
+    "title": "Importance of the kind of cue for judgments of learning (JOL) and the delayed-JOL effect",
+    "authors": ["John Dunlosky", "Thomas O. Nelson"],
+    "year": 1992,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/BF03210921",
+    "citation_count": 305,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": ["primary_protocol", "stimulus_format", "study_timing", "cue_only_jol", "recall_scoring"],
+    "parameter_bindings": {"study_rate_s": 6, "jol_values": [0, 20, 40, 60, 80, 100], "scored_pairs": 60, "practice_pairs": 6, "blocks": 2, "filler_duration_s": 600, "prefix_scoring_letters": 3},
+    "notes": "Open full text: https://link.springer.com/content/pdf/10.3758/BF03210921.pdf. Citation count and OA status from OpenAlex on 2026-08-23."
+  },
+  {
+    "id": "W2061235287",
+    "title": "The influence of delaying judgments of learning on metacognitive accuracy: A meta-analytic review",
+    "authors": ["Matthew G. Rhodes", "Sarah K. Tauber"],
+    "year": 2011,
+    "journal": "Psychological Bulletin",
+    "doi_or_url": "https://doi.org/10.1037/a0021705",
+    "citation_count": 231,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": ["construct_validity", "resolution_measure", "delayed_jol_evidence"],
+    "parameter_bindings": {"resolution_metric": "Goodman-Kruskal gamma"},
+    "notes": "Public author copy listed by the Rhodes Memory and Metacognition Lab: https://drive.google.com/file/d/0B2UhFfU4xw4aaDJLclVndVl4ZUk/view. Citation count from OpenAlex on 2026-08-23."
+  }
+]
+

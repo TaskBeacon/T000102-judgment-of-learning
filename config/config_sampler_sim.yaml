@@ -1,0 +1,233 @@
+subinfo_fields:
+  - name: subject_id
+    type: int
+    constraints: {min: 101, max: 999, digits: 3}
+  - name: age
+    type: int
+    constraints: {min: 18, max: 80}
+  - name: gender
+    type: choice
+    choices: [Male, Female, Other]
+subinfo_mapping:
+  subject_id: 被试号
+  age: 年龄
+  gender: 性别
+  Male: 男
+  Female: 女
+  Other: 其他
+  Participant Information: 被试信息
+  registration_failed: 注册失败
+  registration_successful: 注册成功
+  invalid_input: "字段 {field} 输入无效"
+
+window:
+  size: [1280, 800]
+  units: deg
+  screen: 0
+  bg_color: "#F4F4F2"
+  fullscreen: false
+  monitor_width_cm: 35.5
+  monitor_distance_cm: 57
+
+task:
+  task_name: Judgment of Learning
+  save_path: ./outputs/sim_sampler
+  language: Chinese
+  voice_name: zh-CN-YunyangNeural
+  voice_enabled: false
+  total_blocks: 2
+  total_trials: 8
+  trial_per_block: 4
+  practice_pairs: 2
+  scored_pairs: 8
+  pairs_per_block: 4
+  conditions: [immediate_jol, delayed_jol]
+  condition_weights: null
+  jol_keys: ["1", "2", "3", "4", "5", "6"]
+  jol_values: [0, 20, 40, 60, 80, 100]
+  filler_keys: {odd: f, even: j}
+  submit_key: return
+  continue_key: space
+  key_list: [space, "1", "2", "3", "4", "5", "6", f, j, return]
+  study_duration_s: 6.0
+  jol_response_window_s: 8.0
+  filler_duration_s: 20.0
+  filler_trial_duration_s: 5.0
+  filler_trials: 4
+  recall_response_window_s: 12.0
+  prefix_scoring_letters: 3
+  seed_mode: same_within_sub
+  overall_seed: 102102
+  plan_seed: 102102
+  delta: 0.0
+  phase_order: [instruction, practice, study_pair, jol_rating, filler_problem, cued_recall, summary]
+
+timing:
+  post_delay_s: 0.001
+
+stimuli:
+  instruction_general:
+    type: text
+    font: SimHei
+    text: |
+      学习判断任务（Judgment of Learning）
+
+      你将学习无关的英文名词对。之后只看到第一个词时，请预测自己在最终测试中回忆出第二个词的概率。
+      这是一项对未来记忆的预测，不是对当前答案正确性的信心评分。
+
+      预测使用六档概率：0%、20%、40%、60%、80%、100%。
+      最终测试请在输入框键入第二个英文词，并按【回车键】提交。
+
+      按【空格键】继续。
+    color: "#171717"
+    height: 0.56
+    wrapWidth: 22
+    pos: [0, 0]
+  instruction_practice:
+    type: text
+    font: SimHei
+    text: |
+      练习阶段
+
+      先学习 6 对练习词。部分预测会紧接学习出现，部分预测会在若干项目后出现。
+      预测时只显示第一个词和问号；请按数字键 1–6 选择概率。
+      练习词不会进入最终回忆计分。
+
+      按【空格键】开始。
+    color: "#171717"
+    height: 0.60
+    wrapWidth: 21
+    pos: [0, 0]
+  instruction_study_block:
+    type: text
+    font: SimHei
+    text: |
+      正式学习　第 {block_num} / {total_blocks} 组
+
+      每个词对显示 6 秒。请尽力记住第二个词。
+      预测屏可能立即出现，也可能在若干项目之后出现；两种情况下都请预测最终回忆概率。
+
+      按【空格键】开始本组。
+    color: "#171717"
+    height: 0.60
+    wrapWidth: 21
+    pos: [0, 0]
+  instruction_filler:
+    type: text
+    font: SimHei
+    text: |
+      干扰阶段
+
+      判断每个算式结果是奇数还是偶数。
+      奇数按【F】，偶数按【J】。
+      请保持准确并持续作答；完成后进入最终回忆。
+
+      按【空格键】开始。
+    color: "#171717"
+    height: 0.62
+    wrapWidth: 20
+    pos: [0, 0]
+  instruction_recall:
+    type: text
+    font: SimHei
+    text: |
+      最终线索回忆
+
+      屏幕只显示每个词对的第一个词。请在输入框键入与它配对的第二个英文词，然后按【回车键】提交。
+      若不确定，也请尽量作答。拼写评分以前三个英文字母为准。
+
+      按【空格键】开始。
+    color: "#171717"
+    height: 0.62
+    wrapWidth: 21
+    pos: [0, 0]
+  study_cue: {type: text, font: Arial, text: "{cue}", color: "#111827", height: 0.9, wrapWidth: 5, pos: [-4, 0]}
+  study_separator: {type: text, font: Arial, text: "—", color: "#6B7280", height: 0.8, pos: [0, 0]}
+  study_target: {type: text, font: Arial, text: "{target}", color: "#1D4ED8", height: 0.9, wrapWidth: 5, pos: [4, 0]}
+  jol_cue: {type: text, font: Arial, text: "{cue}", color: "#111827", height: 0.88, wrapWidth: 5, pos: [-2.4, 2.2]}
+  jol_unknown_target: {type: text, font: Arial, text: "—  ?", color: "#6B7280", height: 0.88, wrapWidth: 5, pos: [2.4, 2.2]}
+  jol_question: {type: text, font: SimHei, text: "约 10 分钟后，只看到第一个词时，你能回忆出第二个词的概率是多少？", color: "#171717", height: 0.50, wrapWidth: 21, pos: [0, 0.45]}
+  jol_option_1: {type: text, font: SimHei, text: "1\n0%", color: "#1D4ED8", height: 0.45, wrapWidth: 2.2, pos: [-7.5, -2.7]}
+  jol_option_2: {type: text, font: SimHei, text: "2\n20%", color: "#1D4ED8", height: 0.45, wrapWidth: 2.2, pos: [-4.5, -2.7]}
+  jol_option_3: {type: text, font: SimHei, text: "3\n40%", color: "#1D4ED8", height: 0.45, wrapWidth: 2.2, pos: [-1.5, -2.7]}
+  jol_option_4: {type: text, font: SimHei, text: "4\n60%", color: "#1D4ED8", height: 0.45, wrapWidth: 2.2, pos: [1.5, -2.7]}
+  jol_option_5: {type: text, font: SimHei, text: "5\n80%", color: "#1D4ED8", height: 0.45, wrapWidth: 2.2, pos: [4.5, -2.7]}
+  jol_option_6: {type: text, font: SimHei, text: "6\n100%", color: "#1D4ED8", height: 0.45, wrapWidth: 2.2, pos: [7.5, -2.7]}
+  filler_problem: {type: text, font: Arial, text: "{problem}", color: "#111827", height: 1.05, wrapWidth: 15, pos: [0, 1.0]}
+  filler_left_label: {type: text, font: SimHei, text: "F　奇数", color: "#1D4ED8", height: 0.55, wrapWidth: 5, pos: [-4, -2.0]}
+  filler_right_label: {type: text, font: SimHei, text: "J　偶数", color: "#1D4ED8", height: 0.55, wrapWidth: 5, pos: [4, -2.0]}
+  recall_cue: {type: text, font: Arial, text: "{cue}", color: "#111827", height: 0.90, wrapWidth: 5, pos: [-2.4, 2.2]}
+  recall_unknown_target: {type: text, font: Arial, text: "—  ?", color: "#6B7280", height: 0.90, wrapWidth: 5, pos: [2.4, 2.2]}
+  recall_entry:
+    type: textbox
+    text: ""
+    font: Arial
+    letterHeight: 0.62
+    size: [10, 1.45]
+    pos: [0, -0.2]
+    color: "#111827"
+    borderColor: "#6B7280"
+    fillColor: "#FFFFFF"
+    borderWidth: 2
+    alignment: center
+    anchor: center
+    editable: true
+  recall_submit_hint: {type: text, font: SimHei, text: "输入第二个英文词后按【回车键】提交", color: "#4B5563", height: 0.45, wrapWidth: 16, pos: [0, -3.0]}
+  good_bye:
+    type: text
+    font: SimHei
+    text: |
+      任务结束
+
+      即时预测项目：回忆率 {immediate_recall}　校准误差 {immediate_calibration}　分辨率 γ {immediate_gamma}
+      延迟预测项目：回忆率 {delayed_recall}　校准误差 {delayed_calibration}　分辨率 γ {delayed_gamma}
+
+      校准误差越接近 0 越好；分辨率 γ 越接近 1，越能区分之后会记得和会忘记的项目。
+      感谢参与。按【空格键】退出。
+    color: "#171717"
+    height: 0.54
+    wrapWidth: 23
+    pos: [0, 0]
+
+triggers:
+  map:
+    experiment_start: 1
+    block_start: 10
+    block_end: 19
+    study_immediate_onset: 20
+    study_delayed_onset: 21
+    jol_immediate_onset: 30
+    jol_delayed_onset: 31
+    jol_response_1: 40
+    jol_response_2: 41
+    jol_response_3: 42
+    jol_response_4: 43
+    jol_response_5: 44
+    jol_response_6: 45
+    jol_timeout: 46
+    filler_onset: 50
+    filler_odd_response: 51
+    filler_even_response: 52
+    filler_timeout: 53
+    recall_immediate_onset: 60
+    recall_delayed_onset: 61
+    recall_submit: 62
+    recall_timeout: 63
+    experiment_end: 99
+  driver: {type: serial_url, url: "loop://", baudrate: 115200, timeout: 1}
+  policy: {strict: false}
+  timing: {post_delay_s: 0.001}
+
+sim:
+  output_dir: outputs/sim_sampler
+  seed: 102103
+  participant_id: sim102
+  session_id: sub-sim102_task-judgment-of-learning_seed102103_sampler
+  log_path: outputs/sim_sampler/sub-sim102_task-judgment-of-learning_seed102103_sampler_sim_events.jsonl
+  policy: warn
+  default_rt_s: 0.10
+  clamp_rt: false
+  responder:
+    type: responders.task_sampler:TaskSamplerResponder
+    kwargs: {jol_high_rate: 0.55, filler_accuracy: 0.85, timeout_rate: 0.08, rt_mean_s: 0.30}
+

@@ -1,0 +1,2546 @@
+[
+  {
+    "id": "W4233638968",
+    "title": "Metacognitive theories",
+    "authors": [
+      "Gregory Schraw",
+      "David Moshman"
+    ],
+    "year": 1995,
+    "journal": "Educational Psychology Review",
+    "doi_or_url": "https://doi.org/10.1007/bf02212307",
+    "citation_count": 1390,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2000803197",
+    "title": "How to measure metacognition",
+    "authors": [
+      "Stephen M. Fleming",
+      "Hakwan Lau"
+    ],
+    "year": 2014,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2014.00443",
+    "citation_count": 1348,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2059052306",
+    "title": "Metacognitive Experiences in Consumer Judgment and Decision Making",
+    "authors": [
+      "Norbert Schwarz"
+    ],
+    "year": 2004,
+    "journal": "Journal of Consumer Psychology",
+    "doi_or_url": "https://doi.org/10.1207/s15327663jcp1404_2",
+    "citation_count": 1339,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1963527934",
+    "title": "Goal Setting and Self-Efficacy During Self-Regulated Learning",
+    "authors": [
+      "Dale H. Schunk"
+    ],
+    "year": 1990,
+    "journal": "Educational Psychologist",
+    "doi_or_url": "https://doi.org/10.1207/s15326985ep2501_6",
+    "citation_count": 1020,
+    "is_high_impact": false,
+    "open_access": false,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2123135030",
+    "title": "Factors that determine false recall: A multiple regression analysis",
+    "authors": [
+      "Henry L. Roediger",
+      "Jason M. Watson",
+      "Kathleen B. McDermott",
+      "David A. Gallo"
+    ],
+    "year": 2001,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/bf03196177",
+    "citation_count": 864,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2083133776",
+    "title": "Principles derived from the study of simple skills do not generalize to complex skill learning",
+    "authors": [
+      "Gabriele Wulf",
+      "Charles H. Shea"
+    ],
+    "year": 2002,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/bf03196276",
+    "citation_count": 828,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2074489301",
+    "title": "The Temporal Dynamics Model of Emotional Memory Processing: A Synthesis on the Neurobiological Basis of Stress-Induced Amnesia, Flashbulb and Traumatic Memories, and the Yerkes-Dodson Law",
+    "authors": [
+      "David M. Diamond",
+      "Adam M. Campbell",
+      "Collin R. Park",
+      "Joshua D. Halonen",
+      "Phillip R. Zoladz"
+    ],
+    "year": 2007,
+    "journal": "Neural Plasticity",
+    "doi_or_url": "https://doi.org/10.1155/2007/60803",
+    "citation_count": 772,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3085414015",
+    "title": "Prejudice Reduction: Progress and Challenges",
+    "authors": [
+      "Elizabeth Levy Paluck",
+      "Roni Porat",
+      "Chelsey S. Clark",
+      "Donald P. Green"
+    ],
+    "year": 2020,
+    "journal": "Annual Review of Psychology",
+    "doi_or_url": "https://doi.org/10.1146/annurev-psych-071620-030619",
+    "citation_count": 702,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2920871702",
+    "title": "Best practice guidance for linear mixed-effects models in psychological science",
+    "authors": [
+      "Lotte Meteyard",
+      "Robert Davies"
+    ],
+    "year": 2020,
+    "journal": "Journal of Memory and Language",
+    "doi_or_url": "https://doi.org/10.1016/j.jml.2020.104092",
+    "citation_count": 698,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2802898499",
+    "title": "Future time perspective: A systematic review and meta-analysis.",
+    "authors": [
+      "Dorien Kooij",
+      "Ruth Kanfer",
+      "M. Betts",
+      "Cort W. Rudolph"
+    ],
+    "year": 2018,
+    "journal": "Journal of Applied Psychology",
+    "doi_or_url": "https://doi.org/10.1037/apl0000306",
+    "citation_count": 571,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1974993098",
+    "title": "The promise and perils of self-regulated study",
+    "authors": [
+      "Nate Kornell",
+      "Robert A. Bjork"
+    ],
+    "year": 2007,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/bf03194055",
+    "citation_count": 525,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2210563386",
+    "title": "Subjective Cognitive Decline in Older Adults: An Overview of Self-Report Measures Used Across 19 International Research Studies",
+    "authors": [
+      "Laura A. Rabin",
+      "the Alzheimer\u2019s Disease Neuroimaging Initiative",
+      "Colette M. Smart",
+      "Paul K. Crane",
+      "Rebecca E. Amariglio",
+      "Lorin Berman",
+      "Mer\u00e7\u00e9 Boada",
+      "Rachel F. Buckley",
+      "Ga\u00ebl Ch\u00e9telat",
+      "Bruno Dubois",
+      "Kathryn A. Ellis",
+      "Katherine A. Gifford"
+    ],
+    "year": 2015,
+    "journal": "Journal of Alzheimer s Disease",
+    "doi_or_url": "https://doi.org/10.3233/jad-150154",
+    "citation_count": 474,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2124408304",
+    "title": "The development of metacognitive ability in adolescence",
+    "authors": [
+      "Leonora G Weil",
+      "Stephen M. Fleming",
+      "Iroise Dumontheil",
+      "Emma J. Kilford",
+      "Rimona S. Weil",
+      "Geraint Rees",
+      "Raymond J. Dolan",
+      "Sarah\u2010Jayne Blakemore"
+    ],
+    "year": 2013,
+    "journal": "Consciousness and Cognition",
+    "doi_or_url": "https://doi.org/10.1016/j.concog.2013.01.004",
+    "citation_count": 424,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2012757584",
+    "title": "Prefrontal Contributions to Metacognition in Perceptual Decision Making",
+    "authors": [
+      "Stephen M. Fleming",
+      "Josefien Huijgen",
+      "Raymond J. Dolan"
+    ],
+    "year": 2012,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.6489-11.2012",
+    "citation_count": 419,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2807783427",
+    "title": "Immersive VR and Education: Embodied Design Principles That Include Gesture and Hand Controls",
+    "authors": [
+      "Mina C. Johnson\u2010Glenberg"
+    ],
+    "year": 2018,
+    "journal": "Frontiers in Robotics and AI",
+    "doi_or_url": "https://doi.org/10.3389/frobt.2018.00081",
+    "citation_count": 402,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2080470571",
+    "title": "Supra-personal cognitive control and metacognition",
+    "authors": [
+      "Nicholas Shea",
+      "Annika Boldt",
+      "Dan Bang",
+      "Nick Yeung",
+      "Cecilia Heyes",
+      "Chris Frith"
+    ],
+    "year": 2014,
+    "journal": "Trends in Cognitive Sciences",
+    "doi_or_url": "https://doi.org/10.1016/j.tics.2014.01.006",
+    "citation_count": 389,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2116024745",
+    "title": "Metacognition, achievement goals, study strategies and academic achievement: pathways to achievement",
+    "authors": [
+      "Anneke Vrugt",
+      "Frans J. Oort"
+    ],
+    "year": 2008,
+    "journal": "Metacognition and Learning",
+    "doi_or_url": "https://doi.org/10.1007/s11409-008-9022-4",
+    "citation_count": 388,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2111898826",
+    "title": "Metacognition: computation, biology and function",
+    "authors": [
+      "Stephen M. Fleming",
+      "Raymond J. Dolan",
+      "Chris Frith"
+    ],
+    "year": 2012,
+    "journal": "Philosophical Transactions of the Royal Society B Biological Sciences",
+    "doi_or_url": "https://doi.org/10.1098/rstb.2012.0021",
+    "citation_count": 380,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2012211406",
+    "title": "An own-age bias in face recognition for children and older adults",
+    "authors": [
+      "Jeffrey S. Anastasi",
+      "Matthew G. Rhodes"
+    ],
+    "year": 2005,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/bf03206441",
+    "citation_count": 373,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2101536199",
+    "title": "Eyewitness Evidence",
+    "authors": [
+      "Gary L. Wells",
+      "Amina Memon",
+      "Steven Penrod"
+    ],
+    "year": 2006,
+    "journal": "Gothic.net",
+    "doi_or_url": "https://doi.org/10.1111/j.1529-1006.2006.00027.x",
+    "citation_count": 370,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2599003882",
+    "title": "The role of prior experience in informing and motivating earthquake preparedness",
+    "authors": [
+      "Julia Becker",
+      "Douglas Paton",
+      "David Johnston",
+      "Kevin R. Ronan",
+      "John McClure"
+    ],
+    "year": 2017,
+    "journal": "International Journal of Disaster Risk Reduction",
+    "doi_or_url": "https://doi.org/10.1016/j.ijdrr.2017.03.006",
+    "citation_count": 349,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2609152685",
+    "title": "Working Memory in the Prefrontal Cortex",
+    "authors": [
+      "Shintaro Funahashi"
+    ],
+    "year": 2017,
+    "journal": "Brain Sciences",
+    "doi_or_url": "https://doi.org/10.3390/brainsci7050049",
+    "citation_count": 344,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2095488152",
+    "title": "Domain-specific impairment in metacognitive accuracy following anterior prefrontal lesions",
+    "authors": [
+      "Stephen M. Fleming",
+      "Jihye Ryu",
+      "John G. Golfinos",
+      "Karen Blackmon"
+    ],
+    "year": 2014,
+    "journal": "Brain",
+    "doi_or_url": "https://doi.org/10.1093/brain/awu221",
+    "citation_count": 343,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2107411295",
+    "title": "A computational framework for the study of confidence in humans and animals",
+    "authors": [
+      "\u00c1d\u00e1m Kepecs",
+      "Zachary F. Mainen"
+    ],
+    "year": 2012,
+    "journal": "Philosophical Transactions of the Royal Society B Biological Sciences",
+    "doi_or_url": "https://doi.org/10.1098/rstb.2012.0037",
+    "citation_count": 336,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2064966884",
+    "title": "Anatomical Coupling between Distinct Metacognitive Systems for Memory and Visual Perception",
+    "authors": [
+      "Li Yan McCurdy",
+      "Brian Maniscalco",
+      "Janet Metcalfe",
+      "Kayuet Liu",
+      "Floris P. de Lange",
+      "Hakwan Lau"
+    ],
+    "year": 2013,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.1890-12.2013",
+    "citation_count": 330,
+    "is_high_impact": false,
+    "open_access": false,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2072022003",
+    "title": "The calibration and resolution of confidence in perceptual judgments",
+    "authors": [
+      "Joseph V. Baranski",
+      "William M. Petrusic"
+    ],
+    "year": 1994,
+    "journal": "Perception & Psychophysics",
+    "doi_or_url": "https://doi.org/10.3758/bf03205299",
+    "citation_count": 327,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4386221177",
+    "title": "Educational Design Principles of Using AI Chatbot That Supports Self-Regulated Learning in Education: Goal Setting, Feedback, and Personalization",
+    "authors": [
+      "Daniel Chang",
+      "Michael Pin-Chuan Lin",
+      "Shiva Hajian",
+      "Quincy Q. Wang"
+    ],
+    "year": 2023,
+    "journal": "Sustainability",
+    "doi_or_url": "https://doi.org/10.3390/su151712921",
+    "citation_count": 324,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2110882223",
+    "title": "Metacognitive awareness of learning strategies in undergraduates",
+    "authors": [
+      "Jennifer A. McCabe"
+    ],
+    "year": 2010,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/s13421-010-0035-2",
+    "citation_count": 310,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2789452615",
+    "title": "Domain-General and Domain-Specific Patterns of Activity Supporting Metacognition in Human Prefrontal Cortex",
+    "authors": [
+      "Jorge Morales",
+      "Hakwan Lau",
+      "Stephen M. Fleming"
+    ],
+    "year": 2018,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.2360-17.2018",
+    "citation_count": 308,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2033624480",
+    "title": "Global Workspace Dynamics: Cortical \u201cBinding and Propagation\u201d Enables Conscious Contents",
+    "authors": [
+      "Bernard J. Baars",
+      "Stan Franklin",
+      "Thomas Z. Rams\u00f8y"
+    ],
+    "year": 2013,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2013.00200",
+    "citation_count": 300,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2790340646",
+    "title": "Embodied learning: introducing a taxonomy based on bodily engagement and task integration",
+    "authors": [
+      "Alexander Skulmowski",
+      "G\u00fcnter Daniel Rey"
+    ],
+    "year": 2018,
+    "journal": "Cognitive Research Principles and Implications",
+    "doi_or_url": "https://doi.org/10.1186/s41235-018-0092-9",
+    "citation_count": 300,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2165850958",
+    "title": "Awareness of Age-Related Change: Examination of a (Mostly) Unexplored Concept",
+    "authors": [
+      "Manfred Diehl",
+      "H.W. Wahl"
+    ],
+    "year": 2009,
+    "journal": "The Journals of Gerontology Series B",
+    "doi_or_url": "https://doi.org/10.1093/geronb/gbp110",
+    "citation_count": 297,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2107415727",
+    "title": "Illiteracy: The Neuropsychology of Cognition Without Reading",
+    "authors": [
+      "Alfredo Ardila",
+      "Paulo Henrique Ferreira Bertolucci",
+      "L\u00facia Willadino Braga",
+      "Alexandre Castro\u2010Caldas",
+      "Terry Judd",
+      "Mary H. Kosmidis",
+      "Esmeralda Matute",
+      "Ricardo Nitr\u00edni",
+      "Feggy Ostrosky\u2010Sol\u00eds",
+      "M\u00f3nica Rosselli"
+    ],
+    "year": 2010,
+    "journal": "Archives of Clinical Neuropsychology",
+    "doi_or_url": "https://doi.org/10.1093/arclin/acq079",
+    "citation_count": 294,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2280004449",
+    "title": "From Subjective Cognitive Complaints to Dementia",
+    "authors": [
+      "Marcelo Mendon\u00e7a",
+      "Lu\u00edsa Alves",
+      "Paulo Bugalho"
+    ],
+    "year": 2015,
+    "journal": "American Journal of Alzheimer s Disease & Other Dementias\u00ae",
+    "doi_or_url": "https://doi.org/10.1177/1533317515592331",
+    "citation_count": 282,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2082357606",
+    "title": "Accounts of the confidence-accuracy relation in recognition memory",
+    "authors": [
+      "Thomas A. Busey",
+      "Jennifer L. Tunnicliff",
+      "Geoffrey R. Loftus",
+      "Elizabeth F. Loftus"
+    ],
+    "year": 2000,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/bf03210724",
+    "citation_count": 281,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2800087922",
+    "title": "A New Layered Model on Emotional Intelligence",
+    "authors": [
+      "Athanasios Drigas",
+      "Chara Papoutsi"
+    ],
+    "year": 2018,
+    "journal": "Behavioral Sciences",
+    "doi_or_url": "https://doi.org/10.3390/bs8050045",
+    "citation_count": 269,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2084769389",
+    "title": "Why interleaving enhances inductive learning: The roles of discrimination and retrieval",
+    "authors": [
+      "Monica S. Birnbaum",
+      "Nate Kornell",
+      "Elizabeth Ligon Bjork",
+      "Robert A. Bjork"
+    ],
+    "year": 2012,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/s13421-012-0272-7",
+    "citation_count": 261,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2171381636",
+    "title": "Real-World Cognitive--and Metacognitive--Dysfunction in Schizophrenia: A New Approach for Measuring (and Remediating) More \"Right Stuff\"",
+    "authors": [
+      "Danny Koren",
+      "L. J. Seidman",
+      "Morris Goldsmith",
+      "Philip D. Harvey"
+    ],
+    "year": 2006,
+    "journal": "Schizophrenia Bulletin",
+    "doi_or_url": "https://doi.org/10.1093/schbul/sbj035",
+    "citation_count": 257,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2063392212",
+    "title": "Novelty assessment in the brain and long-term memory encoding",
+    "authors": [
+      "Endel Tulving",
+      "Neal E. A. Kroll"
+    ],
+    "year": 1995,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/bf03210977",
+    "citation_count": 257,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2000153978",
+    "title": "Individual differences in metacognition: Evidence against a general metacognitive ability",
+    "authors": [
+      "William L. Kelemen",
+      "Peter J. Frost",
+      "Charles A. Weaver"
+    ],
+    "year": 2000,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/bf03211579",
+    "citation_count": 254,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2077430265",
+    "title": "Sources of information in metamemory: Judgments of learning and feelings of knowing",
+    "authors": [
+      "Bennett L. Schwartz"
+    ],
+    "year": 1994,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/bf03213977",
+    "citation_count": 253,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1996286566",
+    "title": "Implicit and explicit contributions to statistical learning",
+    "authors": [
+      "Laura Batterink",
+      "Paul J. Reber",
+      "Helen J. Neville",
+      "Ken A. Paller"
+    ],
+    "year": 2015,
+    "journal": "Journal of Memory and Language",
+    "doi_or_url": "https://doi.org/10.1016/j.jml.2015.04.004",
+    "citation_count": 250,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4386820332",
+    "title": "Metacognition and Confidence: A Review and Synthesis",
+    "authors": [
+      "Stephen M. Fleming"
+    ],
+    "year": 2023,
+    "journal": "Annual Review of Psychology",
+    "doi_or_url": "https://doi.org/10.1146/annurev-psych-022423-032425",
+    "citation_count": 246,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2782252983",
+    "title": "Teaching the science of learning",
+    "authors": [
+      "Yana Weinstein",
+      "Christopher R. Madan",
+      "Megan Sumeracki"
+    ],
+    "year": 2018,
+    "journal": "Cognitive Research Principles and Implications",
+    "doi_or_url": "https://doi.org/10.1186/s41235-017-0087-y",
+    "citation_count": 243,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2156405776",
+    "title": "Controlling uncertainty: A review of human behavior in complex dynamic environments.",
+    "authors": [
+      "Magda Osman"
+    ],
+    "year": 2010,
+    "journal": "Psychological Bulletin",
+    "doi_or_url": "https://doi.org/10.1037/a0017815",
+    "citation_count": 234,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2127617787",
+    "title": "What Is Meant by Argumentative Competence? An Integrative Review of Methods of Analysis and Assessment in Education",
+    "authors": [
+      "Chrysi Rapanta",
+      "Merc\u00e8 Garc\u00eda-Mil\u00e0",
+      "Sandra Gilabert"
+    ],
+    "year": 2013,
+    "journal": "Review of Educational Research",
+    "doi_or_url": "https://doi.org/10.3102/0034654313487606",
+    "citation_count": 224,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2072166773",
+    "title": "Gaming science: the \u201cGamification\u201d of scientific thinking",
+    "authors": [
+      "Bradley J. Morris",
+      "Steve Croker",
+      "Corinne Zimmerman",
+      "Devin Gill",
+      "Connie J. Romig"
+    ],
+    "year": 2013,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2013.00607",
+    "citation_count": 222,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2161583652",
+    "title": "Episodic retrieval and the cortical binding of relational activity",
+    "authors": [
+      "Arthur P. Shimamura"
+    ],
+    "year": 2011,
+    "journal": "Cognitive Affective & Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3758/s13415-011-0031-4",
+    "citation_count": 221,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2795212323",
+    "title": "The interplay between self-regulation in learning and cognitive load",
+    "authors": [
+      "Tina Seufert"
+    ],
+    "year": 2018,
+    "journal": "Educational Research Review",
+    "doi_or_url": "https://doi.org/10.1016/j.edurev.2018.03.004",
+    "citation_count": 220,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2055606482",
+    "title": "Multiple demonstrations of metacognition in nonhumans: Converging evidence or multiple mechanisms?",
+    "authors": [
+      "Robert R. Hampton"
+    ],
+    "year": 2009,
+    "journal": "Comparative Cognition & Behavior Reviews",
+    "doi_or_url": "https://doi.org/10.3819/ccbr.2009.40002",
+    "citation_count": 217,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2944441541",
+    "title": "The role of prior knowledge and curiosity in learning",
+    "authors": [
+      "Shirlene Wade",
+      "Celeste Kidd"
+    ],
+    "year": 2019,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/s13423-019-01598-6",
+    "citation_count": 216,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2153956108",
+    "title": "Context availability and the recall of abstract and concrete words",
+    "authors": [
+      "Paula J. Schwanenflugel",
+      "Carolyn E. Akin",
+      "Wei\u2010Ming Luh"
+    ],
+    "year": 1992,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/bf03208259",
+    "citation_count": 214,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3092131469",
+    "title": "Psychology as a Historical Science",
+    "authors": [
+      "Michael Muthukrishna",
+      "Joseph Henrich",
+      "Edward Slingerland"
+    ],
+    "year": 2020,
+    "journal": "Annual Review of Psychology",
+    "doi_or_url": "https://doi.org/10.1146/annurev-psych-082820-111436",
+    "citation_count": 213,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2013742291",
+    "title": "A Model of Green Consumption Behavior Constructed by the Theory of Planned Behavior",
+    "authors": [
+      "Shwu-Ing Wu",
+      "Jiayi Chen"
+    ],
+    "year": 2014,
+    "journal": "International Journal of Marketing Studies",
+    "doi_or_url": "https://doi.org/10.5539/ijms.v6n5p119",
+    "citation_count": 207,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4282940252",
+    "title": "Lessons Learned and Future Directions of MetaTutor: Leveraging Multichannel Data to Scaffold Self-Regulated Learning With an Intelligent Tutoring System",
+    "authors": [
+      "Roger Azevedo",
+      "Fran\u00e7ois Bouchet",
+      "Melissa Duffy",
+      "Jason M. Harley",
+      "Michelle Taub",
+      "Gregory Trevors",
+      "Elizabeth B. Cloude",
+      "Daryn A. Dever",
+      "Megan Wiedbusch",
+      "Franz Wortha",
+      "Rebeca Cerezo"
+    ],
+    "year": 2022,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2022.813632",
+    "citation_count": 204,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2899651677",
+    "title": "Human Metacognition Across Domains: Insights from Individual Differences and Neuroimaging",
+    "authors": [
+      "Marion Rouault",
+      "Andrew McWilliams",
+      "Micah Allen",
+      "Stephen M. Fleming"
+    ],
+    "year": 2018,
+    "journal": "Personality Neuroscience",
+    "doi_or_url": "https://doi.org/10.1017/pen.2018.16",
+    "citation_count": 204,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2138004991",
+    "title": "Toward a Neural Chronometry for the Aesthetic Experience of Music",
+    "authors": [
+      "Elvira Brattico",
+      "Brigitte Bogert",
+      "Thomas Jacobsen"
+    ],
+    "year": 2013,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2013.00206",
+    "citation_count": 202,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2162159993",
+    "title": "Promoting Metacognition and Motivation of Exceptional Children",
+    "authors": [
+      "Scott G. Paris",
+      "Peter Winograd"
+    ],
+    "year": 1990,
+    "journal": "Remedial and Special Education",
+    "doi_or_url": "https://doi.org/10.1177/074193259001100604",
+    "citation_count": 200,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1940738536",
+    "title": "E\u2010readers, Computer Screens, or Paper: Does Reading Comprehension Change Across Media Platforms?",
+    "authors": [
+      "Sara J. Margolin",
+      "Casey Driscoll",
+      "Michael J. Toland",
+      "Jennifer Little Kegler"
+    ],
+    "year": 2013,
+    "journal": "Applied Cognitive Psychology",
+    "doi_or_url": "https://doi.org/10.1002/acp.2930",
+    "citation_count": 199,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2166787720",
+    "title": "A Triadic Neurocognitive Approach to Addiction for Clinical Interventions",
+    "authors": [
+      "Xavier No\u00ebl",
+      "Damien Brevers",
+      "Antoine Bechara"
+    ],
+    "year": 2013,
+    "journal": "Frontiers in Psychiatry",
+    "doi_or_url": "https://doi.org/10.3389/fpsyt.2013.00179",
+    "citation_count": 195,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2079154771",
+    "title": "Multidimensional normative ratings for the International Affective Picture System",
+    "authors": [
+      "Terry M. Libkuman",
+      "Hajime Otani",
+      "Rosalie P. Kern",
+      "Steven G. Viger",
+      "Nicole L. Novak"
+    ],
+    "year": 2007,
+    "journal": "Behavior Research Methods",
+    "doi_or_url": "https://doi.org/10.3758/bf03193164",
+    "citation_count": 192,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2980772488",
+    "title": "Abnormalities of confidence in psychiatry: an overview and future perspectives",
+    "authors": [
+      "Monja Hoven",
+      "Ma\u00ebl Lebreton",
+      "Jan B. Engelmann",
+      "Damiaan Denys",
+      "Judy Luigjes",
+      "Ruth J. van Holst"
+    ],
+    "year": 2019,
+    "journal": "Translational Psychiatry",
+    "doi_or_url": "https://doi.org/10.1038/s41398-019-0602-7",
+    "citation_count": 188,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2125916298",
+    "title": "Predictors of driving safety in early Alzheimer disease",
+    "authors": [
+      "Jeffrey D. Dawson",
+      "Steven W. Anderson",
+      "E. Y. Uc",
+      "Elizabeth Dastrup",
+      "M. Rizzo"
+    ],
+    "year": 2009,
+    "journal": "Neurology",
+    "doi_or_url": "https://doi.org/10.1212/01.wnl.0000341931.35870.49",
+    "citation_count": 187,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2026051038",
+    "title": "Neurovisual rehabilitation: recent developments and future directions",
+    "authors": [
+      "Georg Kerkhoff"
+    ],
+    "year": 2000,
+    "journal": "Journal of Neurology Neurosurgery & Psychiatry",
+    "doi_or_url": "https://doi.org/10.1136/jnnp.68.6.691",
+    "citation_count": 186,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1971992607",
+    "title": "Individual differences, rereading, and self-explanation: Concurrent processing and cue validity as constraints on metacomprehension accuracy",
+    "authors": [
+      "Thomas D. Griffin",
+      "Jennifer Wiley",
+      "Keith W. Thiede"
+    ],
+    "year": 2008,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/mc.36.1.93",
+    "citation_count": 185,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2111434281",
+    "title": "Metacognitive illusions for auditory information: Effects on monitoring and control",
+    "authors": [
+      "Matthew G. Rhodes",
+      "Alan D. Castel"
+    ],
+    "year": 2009,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/pbr.16.3.550",
+    "citation_count": 179,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2073051210",
+    "title": "The Radical Plasticity Thesis: How the Brain Learns to be Conscious",
+    "authors": [
+      "Axel Cleeremans"
+    ],
+    "year": 2011,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2011.00086",
+    "citation_count": 176,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2075703907",
+    "title": "Relating inter-individual differences in metacognitive performance on different perceptual tasks",
+    "authors": [
+      "Chen Song",
+      "Ryota Kanai",
+      "Stephen M. Fleming",
+      "Rimona S. Weil",
+      "D. Samuel Schwarzkopf",
+      "Geraint Rees"
+    ],
+    "year": 2011,
+    "journal": "Consciousness and Cognition",
+    "doi_or_url": "https://doi.org/10.1016/j.concog.2010.12.011",
+    "citation_count": 175,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2151643425",
+    "title": "Distinguishing Age Differences in Knowledge, Strategy Use, and Confidence During Strategic Skill Acquisition.",
+    "authors": [
+      "Dayna R. Touron",
+      "Christopher Hertzog"
+    ],
+    "year": 2004,
+    "journal": "Psychology and Aging",
+    "doi_or_url": "https://doi.org/10.1037/0882-7974.19.3.452",
+    "citation_count": 173,
+    "is_high_impact": false,
+    "open_access": false,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2263765734",
+    "title": "A process-oriented model of metacognition: Links between motivation and executive functioning",
+    "authors": [
+      "John G. Borkowski",
+      "Kim Sang Lorna \u9673\u9257\u7b19 Chan",
+      "Nithi Muthukrishna"
+    ],
+    "year": 2000,
+    "journal": "Lincoln (University of Nebraska)",
+    "doi_or_url": "https://openalex.org/W2263765734",
+    "citation_count": 173,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2112293977",
+    "title": "Predicting biases in very highly educated samples: Numeracy and metacognition",
+    "authors": [
+      "Saima Ghazal",
+      "Edward T. Cokely",
+      "Roc\u00edo Garc\u00eda\u2010Retamero"
+    ],
+    "year": 2014,
+    "journal": "Judgment and Decision Making",
+    "doi_or_url": "https://doi.org/10.1017/s1930297500004952",
+    "citation_count": 172,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2030576411",
+    "title": "Making related errors facilitates learning, but learners do not know it",
+    "authors": [
+      "Barbie J. Huelser",
+      "Janet Metcalfe"
+    ],
+    "year": 2011,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/s13421-011-0167-z",
+    "citation_count": 170,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1991965441",
+    "title": "Tip-of-the-tongue (TOT) states: retrieval, behavior, and experience",
+    "authors": [
+      "Bennett L. Schwartz",
+      "Janet Metcalfe"
+    ],
+    "year": 2011,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/s13421-010-0066-8",
+    "citation_count": 169,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2032355206",
+    "title": "The benefit of generating errors during learning.",
+    "authors": [
+      "R B Potts",
+      "David R. Shanks"
+    ],
+    "year": 2013,
+    "journal": "Journal of Experimental Psychology General",
+    "doi_or_url": "https://doi.org/10.1037/a0033194",
+    "citation_count": 167,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2049367096",
+    "title": "When disfluency is\u2014and is not\u2014a desirable difficulty: The influence of typeface clarity on metacognitive judgments and memory",
+    "authors": [
+      "Carole L. Yue",
+      "Alan D. Castel",
+      "Robert A. Bjork"
+    ],
+    "year": 2012,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/s13421-012-0255-8",
+    "citation_count": 167,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3163652985",
+    "title": "Metacognition: ideas and insights from neuro- and educational sciences",
+    "authors": [
+      "Damien S. Fleur",
+      "Bert Bredeweg",
+      "Wouter van den Bos"
+    ],
+    "year": 2021,
+    "journal": "npj Science of Learning",
+    "doi_or_url": "https://doi.org/10.1038/s41539-021-00089-5",
+    "citation_count": 164,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1671674587",
+    "title": "Representation of retrieval confidence by single neurons in the human medial temporal lobe",
+    "authors": [
+      "Ueli Rutishauser",
+      "Shengxuan Ye",
+      "Matthieu Koroma",
+      "Oana Tudusciuc",
+      "Ian B. Ross",
+      "Jeffrey M. Chung",
+      "Adam N. Mamelak"
+    ],
+    "year": 2015,
+    "journal": "Nature Neuroscience",
+    "doi_or_url": "https://doi.org/10.1038/nn.4041",
+    "citation_count": 163,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1483580517",
+    "title": "The Potentials of Educational Data Mining for Researching Metacognition, Motivation and Self-Regulated Learning",
+    "authors": [
+      "Philip H. Winne",
+      "Ryan S. Baker"
+    ],
+    "year": 2013,
+    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+    "doi_or_url": "https://doi.org/10.5281/zenodo.3554619",
+    "citation_count": 160,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2108324898",
+    "title": "The rereading effect: Metacomprehension accuracy improves across reading trials",
+    "authors": [
+      "Katherine A. Rawson",
+      "John Dunlosky",
+      "Keith W. Thiede"
+    ],
+    "year": 2000,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/bf03209348",
+    "citation_count": 159,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3164959546",
+    "title": "How Local and Global Metacognition Shape Mental Health",
+    "authors": [
+      "Tricia X. F. Seow",
+      "Marion Rouault",
+      "Claire M. Gillan",
+      "Stephen M. Fleming"
+    ],
+    "year": 2021,
+    "journal": "Biological Psychiatry",
+    "doi_or_url": "https://doi.org/10.1016/j.biopsych.2021.05.013",
+    "citation_count": 159,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2167225108",
+    "title": "Working memory capacity and retrieval from long-term memory: the role of controlled search",
+    "authors": [
+      "Nash Unsworth",
+      "Gene A. Brewer",
+      "Gregory J. Spillers"
+    ],
+    "year": 2012,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/s13421-012-0261-x",
+    "citation_count": 159,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2141842377",
+    "title": "Neuropsychological correlates of recollection and familiarity in normal aging",
+    "authors": [
+      "Patrick S. R. Davidson",
+      "Elizabeth L. Glisky"
+    ],
+    "year": 2002,
+    "journal": "Cognitive Affective & Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3758/cabn.2.2.174",
+    "citation_count": 156,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2077512231",
+    "title": "The comparative study of metacognition: Sharper paradigms, safer inferences",
+    "authors": [
+      "J. David Smith",
+      "Michael J. Beran",
+      "Justin J. Couchman",
+      "Mariana V. C. Coutinho"
+    ],
+    "year": 2008,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/pbr.15.4.679",
+    "citation_count": 153,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2757583948",
+    "title": "Guidelines: The do\u2019s, don\u2019ts and don\u2019t knows of direct observation of clinical skills in medical education",
+    "authors": [
+      "Jennifer R. Kogan",
+      "Rose Hatala",
+      "Karen E. Hauer",
+      "Eric S. Holmboe"
+    ],
+    "year": 2017,
+    "journal": "Perspectives on Medical Education",
+    "doi_or_url": "https://doi.org/10.1007/s40037-017-0376-7",
+    "citation_count": 153,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2030126191",
+    "title": "Age differences in accuracy and choosing in eyewitness identification and face recognition",
+    "authors": [
+      "Jean H. Searcy",
+      "James C. Bartlett",
+      "Amina Memon"
+    ],
+    "year": 1999,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/bf03211547",
+    "citation_count": 151,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2982074383",
+    "title": "The Role of Metacognitive Components in Creative Thinking",
+    "authors": [
+      "Xiaoyu Jia",
+      "Weijian Li",
+      "Liren Cao"
+    ],
+    "year": 2019,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2019.02404",
+    "citation_count": 149,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4383199419",
+    "title": "A systematic framework of creative metacognition",
+    "authors": [
+      "Izabela Lebuda",
+      "Mathias Benedek"
+    ],
+    "year": 2023,
+    "journal": "Physics of Life Reviews",
+    "doi_or_url": "https://doi.org/10.1016/j.plrev.2023.07.002",
+    "citation_count": 149,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3193525978",
+    "title": "8 Pillars X 8 Layers Model of Metacognition: Educational Strategies, Exercises &Trainings",
+    "authors": [
+      "Athanasios Drigas",
+      "Eleni Mitsea"
+    ],
+    "year": 2021,
+    "journal": "International Journal of Online and Biomedical Engineering (iJOE)",
+    "doi_or_url": "https://doi.org/10.3991/ijoe.v17i08.23563",
+    "citation_count": 144,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2710084815",
+    "title": "Bridging Cognitive Load and Self-Regulated Learning Research: A complementary approach to contemporary issues in educational research",
+    "authors": [
+      "Anique B. H. de Bruin",
+      "Jeroen J. G. van Merri\u00ebnboer"
+    ],
+    "year": 2017,
+    "journal": "Learning and Instruction",
+    "doi_or_url": "https://doi.org/10.1016/j.learninstruc.2017.06.001",
+    "citation_count": 143,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3081482890",
+    "title": "The development of gender differences in information and communication technology (ICT) literacy in middle adolescence",
+    "authors": [
+      "Timo Gnambs"
+    ],
+    "year": 2020,
+    "journal": "Computers in Human Behavior",
+    "doi_or_url": "https://doi.org/10.1016/j.chb.2020.106533",
+    "citation_count": 143,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3015961046",
+    "title": "Why does peer instruction benefit student learning?",
+    "authors": [
+      "Jonathan G. Tullis",
+      "Robert L. Goldstone"
+    ],
+    "year": 2020,
+    "journal": "Cognitive Research Principles and Implications",
+    "doi_or_url": "https://doi.org/10.1186/s41235-020-00218-5",
+    "citation_count": 141,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2156039716",
+    "title": "Neural Correlates of True Memory, False Memory, and Deception",
+    "authors": [
+      "Nobuhito Abe",
+      "J. Okuda",
+      "Maki Suzuki",
+      "Hiroki Sasaki",
+      "Tetsuya Matsuda",
+      "Etsuro Mori",
+      "M. Tsukada",
+      "Toshikatsu Fujii"
+    ],
+    "year": 2008,
+    "journal": "Cerebral Cortex",
+    "doi_or_url": "https://doi.org/10.1093/cercor/bhn037",
+    "citation_count": 140,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2088431089",
+    "title": "Contributions of beliefs and processing fluency to the effect of relatedness on judgments of learning",
+    "authors": [
+      "Michael L. Mueller",
+      "Sarah K. Tauber",
+      "John Dunlosky"
+    ],
+    "year": 2012,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/s13423-012-0343-6",
+    "citation_count": 139,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3033493619",
+    "title": "Reflections on the field of metacognition: issues, challenges, and opportunities",
+    "authors": [
+      "Roger Azevedo"
+    ],
+    "year": 2020,
+    "journal": "Metacognition and Learning",
+    "doi_or_url": "https://doi.org/10.1007/s11409-020-09231-x",
+    "citation_count": 136,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2912634116",
+    "title": "An integrative memory model of recollection and familiarity to understand memory deficits",
+    "authors": [
+      "Christine Bastin",
+      "Gabriel Besson",
+      "Jessica Simon",
+      "Emma Delhaye",
+      "Marie Geurten",
+      "Sylvie Willems",
+      "\u00c9ric Salmon"
+    ],
+    "year": 2019,
+    "journal": "Behavioral and Brain Sciences",
+    "doi_or_url": "https://doi.org/10.1017/s0140525x19000621",
+    "citation_count": 134,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2018329894",
+    "title": "Confidence and accuracy in deductive reasoning",
+    "authors": [
+      "Jody M. Shynkaruk",
+      "Valerie A. Thompson"
+    ],
+    "year": 2006,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/bf03193584",
+    "citation_count": 131,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2024830110",
+    "title": "Memory strength and the decision process in recognition memory",
+    "authors": [
+      "Michael F. Verde",
+      "Caren M. Rotello"
+    ],
+    "year": 2007,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/bf03193446",
+    "citation_count": 130,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2155326898",
+    "title": "Learning Goals and Progress Feedback during Reading Comprehension Instruction",
+    "authors": [
+      "Dale H. Schunk",
+      "Jo Mary Rice"
+    ],
+    "year": 1991,
+    "journal": "Journal of Reading Behavior",
+    "doi_or_url": "https://doi.org/10.1080/10862969109547746",
+    "citation_count": 130,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2067638653",
+    "title": "A reevaluation of semantic versus nonsemantic processing in implicit memory",
+    "authors": [
+      "Alan S. Brown",
+      "David B. Mitchell"
+    ],
+    "year": 1994,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/bf03198392",
+    "citation_count": 129,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2791113317",
+    "title": "Neural Mechanisms of Social Cognition in Primates",
+    "authors": [
+      "Marco K. Wittmann",
+      "Patricia Lockwood",
+      "Matthew F. S. Rushworth"
+    ],
+    "year": 2018,
+    "journal": "Annual Review of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1146/annurev-neuro-080317-061450",
+    "citation_count": 129,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2107225821",
+    "title": "Stereotypes, stereotype threat and ageing: implications for the understanding and treatment of people with Alzheimer's disease",
+    "authors": [
+      "JANE M. SCHOLL",
+      "Steven R. Sabat"
+    ],
+    "year": 2008,
+    "journal": "Ageing and Society",
+    "doi_or_url": "https://doi.org/10.1017/s0144686x07006241",
+    "citation_count": 128,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3091645833",
+    "title": "Practicing Retrieval Facilitates Learning",
+    "authors": [
+      "Kathleen B. McDermott"
+    ],
+    "year": 2020,
+    "journal": "Annual Review of Psychology",
+    "doi_or_url": "https://doi.org/10.1146/annurev-psych-010419-051019",
+    "citation_count": 126,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2172094940",
+    "title": "Appearances can be deceiving: instructor fluency increases perceptions of learning without increasing actual learning",
+    "authors": [
+      "Shana K. Carpenter",
+      "Miko M. Wilford",
+      "Nate Kornell",
+      "Kellie M. Mullaney"
+    ],
+    "year": 2013,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/s13423-013-0442-z",
+    "citation_count": 125,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2042243602",
+    "title": "Do memorability ratings affect study-time allocation?",
+    "authors": [
+      "Giuliana Mazzoni",
+      "Cesare Cornoldi",
+      "Giampiera Marchitelli"
+    ],
+    "year": 1990,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/bf03197095",
+    "citation_count": 123,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2143125718",
+    "title": "Metacognition in animals: how do we know that they know?",
+    "authors": [
+      "J\u00e9r\u00e9mie Jozefowiez",
+      "J. E. R. Staddon",
+      "Daniel T. Cerutti"
+    ],
+    "year": 2009,
+    "journal": "Comparative Cognition & Behavior Reviews",
+    "doi_or_url": "https://doi.org/10.3819/ccbr.2009.40003",
+    "citation_count": 123,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2951603152",
+    "title": "Confidence modulates exploration and exploitation in value-based learning",
+    "authors": [
+      "Annika Boldt",
+      "Charles Blundell",
+      "Benedetto De Martino"
+    ],
+    "year": 2019,
+    "journal": "Neuroscience of Consciousness",
+    "doi_or_url": "https://doi.org/10.1093/nc/niz004",
+    "citation_count": 121,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1926849645",
+    "title": "Toward a Metacognitive Account of Cognitive Offloading",
+    "authors": [
+      "Timothy L. Dunn",
+      "Evan F. Risko"
+    ],
+    "year": 2015,
+    "journal": "Cognitive Science",
+    "doi_or_url": "https://doi.org/10.1111/cogs.12273",
+    "citation_count": 120,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2951856121",
+    "title": "The neural system of metacognition accompanying decision-making in the prefrontal cortex",
+    "authors": [
+      "Lirong Qiu",
+      "Jie Su",
+      "Yinmei Ni",
+      "Yang Bai",
+      "Xuesong Zhang",
+      "Xiaoli Li",
+      "Xiaohong Wan"
+    ],
+    "year": 2018,
+    "journal": "PLoS Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pbio.2004037",
+    "citation_count": 120,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2771487254",
+    "title": "A Tripartite Neurocognitive Model of Internet Gaming Disorder",
+    "authors": [
+      "Wei Lei",
+      "Shuyue Zhang",
+      "Ofir Turel",
+      "Antoine Bechara",
+      "Qinghua He"
+    ],
+    "year": 2017,
+    "journal": "Frontiers in Psychiatry",
+    "doi_or_url": "https://doi.org/10.3389/fpsyt.2017.00285",
+    "citation_count": 120,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3083992722",
+    "title": "\u201cReports of My Death Were Greatly Exaggerated\u201d: Behavior Genetics in the Postgenomic Era",
+    "authors": [
+      "K. Paige Harden"
+    ],
+    "year": 2020,
+    "journal": "Annual Review of Psychology",
+    "doi_or_url": "https://doi.org/10.1146/annurev-psych-052220-103822",
+    "citation_count": 120,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2952952660",
+    "title": "Causal Evidence for Mnemonic Metacognition in Human Precuneus",
+    "authors": [
+      "Qun Ye",
+      "Futing Zou",
+      "Hakwan Lau",
+      "Yi Hu",
+      "Sze Chai Kwok"
+    ],
+    "year": 2018,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.0660-18.2018",
+    "citation_count": 119,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2011737472",
+    "title": "Metacognition of the testing effect: Guiding learners to predict the benefits of retrieval",
+    "authors": [
+      "Jonathan G. Tullis",
+      "Jason R. Finley",
+      "Aaron S. Benjamin"
+    ],
+    "year": 2012,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/s13421-012-0274-5",
+    "citation_count": 118,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2294911664",
+    "title": "But I Was So Sure! Metacognitive Judgments Are Less Accurate Given Prospectively than Retrospectively",
+    "authors": [
+      "Marta Siedlecka",
+      "Borys\u0142aw Paulewicz",
+      "Micha\u0142 Wierzcho\u0144"
+    ],
+    "year": 2016,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2016.00218",
+    "citation_count": 117,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2157249449",
+    "title": "A Specific Brain Structural Basis for Individual Differences in Reality Monitoring",
+    "authors": [
+      "Marie Buda",
+      "Alex Fornito",
+      "Zara M. Bergstr\u00f6m",
+      "Jon S. Simons"
+    ],
+    "year": 2011,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.3595-11.2011",
+    "citation_count": 117,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2001923084",
+    "title": "Processing strategies and the generation effect: Implications for making a better reader",
+    "authors": [
+      "Patricia A. deWinstanley",
+      "Elizabeth Ligon Bjork"
+    ],
+    "year": 2004,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/bf03196872",
+    "citation_count": 116,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2034922438",
+    "title": "Metacognition and action: a new pathway to understanding social and cognitive aspects of expertise in sport",
+    "authors": [
+      "Tadhg MacIntyre",
+      "Eric R. Igou",
+      "Mark J. Campbell",
+      "Aidan Moran",
+      "James Matthews"
+    ],
+    "year": 2014,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2014.01155",
+    "citation_count": 116,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2117979125",
+    "title": "Value-based modulation of memory encoding involves strategic engagement of fronto-temporal semantic processing regions",
+    "authors": [
+      "Michael S. Cohen",
+      "Jesse Rissman",
+      "Nanthia Suthana",
+      "Alan D. Castel",
+      "Barbara J. Knowlton"
+    ],
+    "year": 2014,
+    "journal": "Cognitive Affective & Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3758/s13415-014-0275-x",
+    "citation_count": 114,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2033267575",
+    "title": "Individual differences in event-based prospective memory: Evidence for multiple processes supporting cue detection",
+    "authors": [
+      "Gene A. Brewer",
+      "Jasper Knight",
+      "Richard L. Marsh",
+      "Nash Unsworth"
+    ],
+    "year": 2010,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/mc.38.3.304",
+    "citation_count": 114,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2068329784",
+    "title": "Healthy older adults\u2019 perceptions of their memory functioning and use of mnemonics",
+    "authors": [
+      "Eugene A. Lovelace",
+      "Paul T. Twohig"
+    ],
+    "year": 1990,
+    "journal": "Bulletin of the Psychonomic Society",
+    "doi_or_url": "https://doi.org/10.3758/bf03333979",
+    "citation_count": 114,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2072633722",
+    "title": "Memory and metamemory for inverted words: Illusions of competency and desirable difficulties",
+    "authors": [
+      "Victor W. Sungkhasettee",
+      "Michael C. Friedman",
+      "Alan D. Castel"
+    ],
+    "year": 2011,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/s13423-011-0114-9",
+    "citation_count": 113,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  }
+]

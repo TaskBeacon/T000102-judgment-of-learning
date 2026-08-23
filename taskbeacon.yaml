@@ -1,0 +1,22 @@
+id: T000102
+slug: judgment-of-learning
+title: Judgment of Learning
+variant: baseline
+version:
+  release_tag: v0.1.0
+maturity: smoke_tested
+acquisition: behavior
+license: MIT
+authors:
+  - TaskBeacon
+contracts:
+  taps: v0.2.0
+runtime:
+  profile: psyflow
+  entrypoint: main.py
+tags:
+  - metamemory
+  - judgment-of-learning
+  - paired-associate-learning
+  - calibration
+  - resolution
