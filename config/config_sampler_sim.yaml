@@ -214,7 +214,7 @@ triggers:
     recall_submit: 62
     recall_timeout: 63
     experiment_end: 99
-  driver: {type: serial_url, url: "loop://", baudrate: 115200, timeout: 1}
+  driver: {type: mock, print_codes: true}
   policy: {strict: false}
   timing: {post_delay_s: 0.001}
 
