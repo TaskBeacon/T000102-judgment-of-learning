@@ -47,7 +47,7 @@ This audit was derived from the cited papers before task code was written. The l
    - Stimuli shown: first word alone, an editable response box, and a submit hint.
    - Valid key: `return` submits the typed second word.
    - Timeout behavior: records an omission and advances.
-   - Next state: intertrial fixation or task summary.
+   - Next state: next recall cue or task summary.
 
 ## 3. Condition Semantics
 
@@ -103,7 +103,7 @@ This audit was derived from the cited papers before task code was written. The l
 - JOL onset: immediate `30`, delayed `31`; JOL response keys `40..45`; timeout `46`.
 - Filler: onset `50`; odd/even response `51/52`; timeout `53`.
 - Recall onset: prior-immediate `60`, prior-delayed `61`; submit `62`; timeout `63`.
-- Fixation: `70`; instruction/summary screens use lifecycle markers only.
+- Instruction and summary screens use lifecycle markers only. No separate fixation occurs.
 
 ## 7. Architecture Decisions (Auditability)
 
@@ -127,7 +127,7 @@ This audit was derived from the cited papers before task code was written. The l
 - Decision: impose finite 8-second JOL and 12-second recall windows.
   - Why inference was required: the classic protocol was participant paced, whereas automated QA/simulation and unattended runs require bounded stages.
   - Citation-supported rationale: response semantics and six-value scale remain exact; only the operational deadline is adapted.
-- Decision: shorten counts and filler duration only in QA/simulation profiles.
+- Decision: shorten counts and timings in QA/simulation profiles.
   - Why inference was required: mechanism-complete automated tests must finish quickly.
   - Citation-supported rationale: preview-only reduction does not alter single-item semantics.
 

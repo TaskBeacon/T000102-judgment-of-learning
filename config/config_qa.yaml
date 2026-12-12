@@ -89,7 +89,7 @@ stimuli:
     text: |
       练习阶段
 
-      先学习 6 对练习词。部分预测会紧接学习出现，部分预测会在若干项目后出现。
+      先学习 2 对练习词。部分预测会紧接学习出现，部分预测会在若干项目后出现。
       预测时只显示第一个词和问号；请按数字键 1–6 选择概率。
       练习词不会进入最终回忆计分。
 
@@ -146,7 +146,7 @@ stimuli:
   study_target: {type: text, font: Arial, text: "{target}", color: "#1D4ED8", height: 0.9, wrapWidth: 5, pos: [4, 0]}
   jol_cue: {type: text, font: Arial, text: "{cue}", color: "#111827", height: 0.88, wrapWidth: 5, pos: [-2.4, 2.2]}
   jol_unknown_target: {type: text, font: Arial, text: "—  ?", color: "#6B7280", height: 0.88, wrapWidth: 5, pos: [2.4, 2.2]}
-  jol_question: {type: text, font: SimHei, text: "约 10 分钟后，只看到第一个词时，你能回忆出第二个词的概率是多少？", color: "#171717", height: 0.50, wrapWidth: 21, pos: [0, 0.45]}
+  jol_question: {type: text, font: SimHei, text: "最终测试只看到第一个词时，你能回忆出第二个词的概率是多少？", color: "#171717", height: 0.50, wrapWidth: 21, pos: [0, 0.45]}
   jol_option_1: {type: text, font: SimHei, text: "1\n0%", color: "#1D4ED8", height: 0.45, wrapWidth: 2.2, pos: [-7.5, -2.7]}
   jol_option_2: {type: text, font: SimHei, text: "2\n20%", color: "#1D4ED8", height: 0.45, wrapWidth: 2.2, pos: [-4.5, -2.7]}
   jol_option_3: {type: text, font: SimHei, text: "3\n40%", color: "#1D4ED8", height: 0.45, wrapWidth: 2.2, pos: [-1.5, -2.7]}
@@ -226,10 +226,10 @@ qa:
   strict: false
   max_wait_s: 30.0
   acceptance_criteria:
-    required_columns: [pair_id, condition_id, jol_timing, cue, target, jol_percent, recall_correct, calibration_error, brier_component]
+    expected_trial_count: 8
+    required_columns: [trial_id, subject_id, run_mode, synthetic_fixture, schedule_seed, jol_trial_id, recall_trial_id, pair_id, condition_id, jol_timing, cue, target, jol_percent, recall_correct, calibration_error, brier_component]
     triggers_required: true
 
 responder:
   type: responders.task_sampler:TaskSamplerResponder
   kwargs: {jol_high_rate: 0.55, filler_accuracy: 0.90, timeout_rate: 0.0, rt_mean_s: 0.03}
-

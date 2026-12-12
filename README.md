@@ -59,6 +59,14 @@ There is no adaptive controller. A deterministic participant-seeded schedule enf
 
 Stage-level rows are saved separately for audit. The primary result CSV reduces study, JOL, and recall events to one logical row per scored pair. A JSON summary stores overall and timing-specific metrics plus calibration bins.
 
+Use complete profiles with their matching modes. QA and both simulations use two practice pairs, two four-pair study blocks and four parity problems. QA scales times through PsyFlow. Simulation uses explicit short timings. These abbreviated blocks cannot reproduce the research delay. QA writes `outputs/qa/qa_trace.csv`. Scripted and sampled runs write `sim_trace.csv` under `outputs/sim` and `outputs/sim_sampler` respectively. Each repeat replaces the same synthetic trace. Automated responders submit an empty box when they press Return, so their recall scores do not estimate memory.
+
+Restrict participant analyses to `run_mode=human` and `synthetic_fixture=false`. Keep `subject_id` and the actual `schedule_seed` (plan seed XOR participant-derived overall seed). The web runtime hashes participant IDs differently. The item row uses the study presentation's `trial_id` and carries `jol_trial_id` and `recall_trial_id` for the other stages. Use `pair_id` within a session to identify the study slot.
+
+Only submitted text earns recall credit. Timeouts have a null RT, retain `recall_draft`, and count as incorrect. Blank submissions are incorrect with no timeout. The recall rate includes all scored items. Calibration bias subtracts `judged_recall_rate` from mean JOL on the same rated items. Absolute calibration error is the magnitude of that bias. Brier scores and calibration bins use the rated subset. Gamma ignores ties and is undefined when there are no comparable pairs. Recheck older files for timed-out drafts and use paired calibration whenever ratings are missing.
+
+Run `python -m pytest -q tests` to verify configuration isolation, schedule constraints, stage linkage, recall semantics and calibration.
+
 ## 3. Configuration Summary
 
 ### a. Subject Info

@@ -49,12 +49,12 @@ task:
   submit_key: return
   continue_key: space
   key_list: [space, "1", "2", "3", "4", "5", "6", f, j, return]
-  study_duration_s: 6.0
-  jol_response_window_s: 8.0
-  filler_duration_s: 20.0
-  filler_trial_duration_s: 5.0
+  study_duration_s: 0.25
+  jol_response_window_s: 0.8
+  filler_duration_s: 2.0
+  filler_trial_duration_s: 0.5
   filler_trials: 4
-  recall_response_window_s: 12.0
+  recall_response_window_s: 0.8
   prefix_scoring_letters: 3
   seed_mode: same_within_sub
   overall_seed: 102102
@@ -89,7 +89,7 @@ stimuli:
     text: |
       练习阶段
 
-      先学习 6 对练习词。部分预测会紧接学习出现，部分预测会在若干项目后出现。
+      先学习 2 对练习词。部分预测会紧接学习出现，部分预测会在若干项目后出现。
       预测时只显示第一个词和问号；请按数字键 1–6 选择概率。
       练习词不会进入最终回忆计分。
 
@@ -104,7 +104,7 @@ stimuli:
     text: |
       正式学习　第 {block_num} / {total_blocks} 组
 
-      每个词对显示 6 秒。请尽力记住第二个词。
+      每个词对显示 0.25 秒。请尽力记住第二个词。
       预测屏可能立即出现，也可能在若干项目之后出现；两种情况下都请预测最终回忆概率。
 
       按【空格键】开始本组。
@@ -146,7 +146,7 @@ stimuli:
   study_target: {type: text, font: Arial, text: "{target}", color: "#1D4ED8", height: 0.9, wrapWidth: 5, pos: [4, 0]}
   jol_cue: {type: text, font: Arial, text: "{cue}", color: "#111827", height: 0.88, wrapWidth: 5, pos: [-2.4, 2.2]}
   jol_unknown_target: {type: text, font: Arial, text: "—  ?", color: "#6B7280", height: 0.88, wrapWidth: 5, pos: [2.4, 2.2]}
-  jol_question: {type: text, font: SimHei, text: "约 10 分钟后，只看到第一个词时，你能回忆出第二个词的概率是多少？", color: "#171717", height: 0.50, wrapWidth: 21, pos: [0, 0.45]}
+  jol_question: {type: text, font: SimHei, text: "最终测试只看到第一个词时，你能回忆出第二个词的概率是多少？", color: "#171717", height: 0.50, wrapWidth: 21, pos: [0, 0.45]}
   jol_option_1: {type: text, font: SimHei, text: "1\n0%", color: "#1D4ED8", height: 0.45, wrapWidth: 2.2, pos: [-7.5, -2.7]}
   jol_option_2: {type: text, font: SimHei, text: "2\n20%", color: "#1D4ED8", height: 0.45, wrapWidth: 2.2, pos: [-4.5, -2.7]}
   jol_option_3: {type: text, font: SimHei, text: "3\n40%", color: "#1D4ED8", height: 0.45, wrapWidth: 2.2, pos: [-1.5, -2.7]}
@@ -227,7 +227,8 @@ sim:
   policy: warn
   default_rt_s: 0.10
   clamp_rt: false
+  enable_scaling: false
+  timing_scale: 1.0
   responder:
     type: scripted
     kwargs: {}
-

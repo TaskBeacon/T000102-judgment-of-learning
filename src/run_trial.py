@@ -62,6 +62,10 @@ def run_trial(
     block_name = str(block_id or spec.stage)
     row: dict[str, Any] = {
         "trial_id": trial_id,
+        "subject_id": settings.subject_id,
+        "schedule_seed": settings.schedule_seed,
+        "run_mode": settings.run_mode,
+        "synthetic_fixture": settings.synthetic_fixture,
         "block_id": block_name,
         "block_idx": int(block_idx or 0),
         **spec.to_dict(),
@@ -128,7 +132,7 @@ def run_trial(
         rating = values[keys.index(response)] if response in keys else None
         row.update(
             response_key=response,
-            response_rt=response_rt,
+            response_rt=response_rt if response else None,
             timed_out=not bool(response),
             jol_percent=rating,
         )
@@ -168,7 +172,7 @@ def run_trial(
         response = str(_record_value(row, "filler_problem", "response", "") or "")
         row.update(
             response_key=response,
-            response_rt=_record_value(row, "filler_problem", "rt", None),
+            response_rt=_record_value(row, "filler_problem", "rt", None) if response else None,
             response_correct=response == spec.correct_key,
             timed_out=not bool(response),
         )
@@ -206,13 +210,14 @@ def run_trial(
         response_box.editable = False
         response_key = str(_record_value(row, "cued_recall", "response", "") or "")
         response_text = str(response_box.getText() or "")
-        correct = recall_is_correct(response_text, spec.target, int(settings.prefix_scoring_letters))
+        submitted = response_key == submit_key
+        correct = submitted and recall_is_correct(response_text, spec.target, int(settings.prefix_scoring_letters))
         row.update(
             response_key=response_key,
             response_text=response_text,
-            response_rt=_record_value(row, "cued_recall", "rt", None),
+            response_rt=_record_value(row, "cued_recall", "rt", None) if submitted else None,
             response_correct=correct,
-            timed_out=not bool(response_key),
+            timed_out=not submitted,
         )
         return row
 

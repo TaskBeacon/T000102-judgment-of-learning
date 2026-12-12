@@ -7,6 +7,27 @@ from dataclasses import asdict, dataclass
 from typing import Any, Iterable
 
 
+def validate_profile(raw: dict[str, Any], mode: str) -> None:
+    flags = {k for k in ("qa", "sim") if k in raw}
+    if flags != (set() if mode == "human" else {mode}) or "extends" in raw:
+        raise ValueError("Choose a complete configuration matching the requested mode")
+    task = raw["task"]
+    counts = (6, 60, 30, 120) if mode == "human" else (2, 8, 4, 4)
+    if tuple(task[k] for k in ("practice_pairs", "scored_pairs", "pairs_per_block", "filler_trials")) != counts:
+        raise ValueError("Unexpected JOL schedule for this profile")
+    if (task["total_trials"] != counts[1] or task["trial_per_block"] != counts[2]
+            or task["total_blocks"] != 2 or task["filler_duration_s"] != counts[3] * task["filler_trial_duration_s"]):
+        raise ValueError("Block or filler schedule is inconsistent")
+    if (task["jol_keys"] != list("123456") or task["jol_values"] != list(range(0, 101, 20))
+            or task["prefix_scoring_letters"] != 3 or task["submit_key"] != "return"
+            or task["filler_keys"] != {"odd": "f", "even": "j"}):
+        raise ValueError("Response mapping differs from the instructions")
+    if mode == "human" and tuple(task[k] for k in (
+        "study_duration_s", "jol_response_window_s", "filler_trial_duration_s", "recall_response_window_s"
+    )) != (6, 8, 5, 12):
+        raise ValueError("Human timing must follow the full protocol")
+
+
 @dataclass(frozen=True)
 class TrialSpec:
     stage: str
@@ -165,14 +186,20 @@ def recall_is_correct(response: Any, target: str, prefix_letters: int = 3) -> bo
 
 def reduce_item_rows(stage_rows: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
     items: dict[str, dict[str, Any]] = {}
+    seen: set[tuple[str, str]] = set()
     for row in stage_rows:
         if bool(row.get("is_practice")) or not str(row.get("pair_id", "")).startswith("b"):
             continue
         pair_id = str(row["pair_id"])
+        stage = row["stage"]
+        if (pair_id, stage) in seen or stage not in ("study", "jol", "recall"):
+            raise ValueError(f"Repeated or invalid {stage} for {pair_id}")
+        seen.add((pair_id, stage))
         item = items.setdefault(
             pair_id,
             {
                 "pair_id": pair_id,
+                **{field: row[field] for field in ("subject_id", "schedule_seed", "run_mode", "synthetic_fixture")},
                 "condition_id": row.get("jol_timing"),
                 "jol_timing": row.get("jol_timing"),
                 "source_block": row.get("source_block"),
@@ -190,8 +217,14 @@ def reduce_item_rows(stage_rows: Iterable[dict[str, Any]]) -> list[dict[str, Any
                 "recall_timeout": True,
             },
         )
-        if row.get("stage") == "jol":
+        if any(item[k] != row[k] for k in ("subject_id", "schedule_seed", "run_mode", "synthetic_fixture",
+                                          "cue", "target", "jol_timing", "source_block", "source_position")):
+            raise ValueError(f"Mismatched presentations for {pair_id}")
+        if stage == "study":
+            item["trial_id"] = row["trial_id"]
+        elif stage == "jol":
             item.update(
+                jol_trial_id=row["trial_id"],
                 jol_key=row.get("response_key", ""),
                 jol_percent=row.get("jol_percent"),
                 jol_probability=(
@@ -201,16 +234,21 @@ def reduce_item_rows(stage_rows: Iterable[dict[str, Any]]) -> list[dict[str, Any
                 jol_timeout=bool(row.get("timed_out")),
             )
         elif row.get("stage") == "recall":
+            timed_out = bool(row.get("timed_out"))
             item.update(
-                recall_response=row.get("response_text", ""),
-                recall_rt=row.get("response_rt"),
-                recall_correct=bool(row.get("response_correct")),
-                recall_timeout=bool(row.get("timed_out")),
+                recall_trial_id=row["trial_id"],
+                recall_response="" if timed_out else row.get("response_text", ""),
+                recall_draft=row.get("response_text", "") if timed_out else "",
+                recall_rt=None if timed_out else row.get("response_rt"),
+                recall_correct=not timed_out and bool(row.get("response_correct")),
+                recall_timeout=timed_out,
             )
 
     reduced = list(items.values())
     reduced.sort(key=lambda row: (int(row["source_block"]), int(row["source_position"])))
     for item in reduced:
+        if not all(k in item for k in ("trial_id", "jol_trial_id", "recall_trial_id")):
+            raise ValueError(f"Incomplete presentations for {item['pair_id']}")
         probability = item.get("jol_probability")
         outcome = 1.0 if item.get("recall_correct") else 0.0
         item["calibration_error"] = None if probability is None else float(probability) - outcome
@@ -237,11 +275,12 @@ def goodman_kruskal_gamma(items: Iterable[dict[str, Any]]) -> float | None:
 
 def _summary(items: list[dict[str, Any]]) -> dict[str, Any]:
     judged = [item for item in items if item.get("jol_probability") is not None]
-    recall_rate = sum(bool(item.get("recall_correct")) for item in items) / len(items) if items else 0.0
+    recall_rate = sum(bool(item.get("recall_correct")) for item in items) / len(items) if items else None
+    judged_recall = sum(bool(item["recall_correct"]) for item in judged) / len(judged) if judged else None
     mean_jol = (
         sum(float(item["jol_probability"]) for item in judged) / len(judged) if judged else None
     )
-    signed_bias = None if mean_jol is None else mean_jol - recall_rate
+    signed_bias = None if mean_jol is None else mean_jol - judged_recall
     brier = (
         sum(float(item["brier_component"]) for item in judged) / len(judged) if judged else None
     )
@@ -258,6 +297,7 @@ def _summary(items: list[dict[str, Any]]) -> dict[str, Any]:
         "n_items": len(items),
         "n_judged": len(judged),
         "recall_rate": recall_rate,
+        "judged_recall_rate": judged_recall,
         "mean_jol": mean_jol,
         "signed_calibration_bias": signed_bias,
         "absolute_calibration_error": None if signed_bias is None else abs(signed_bias),

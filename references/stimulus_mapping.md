@@ -11,7 +11,7 @@
 | `immediate_jol` | `cued_recall` | `recall_cue`, `recall_unknown_target`, `recall_entry`, `recall_submit_hint` | First word plus editable field for typing the paired second word. | `W2091832534` | Final recall presents the stimulus and asks participants to type the response word. | `psychopy_builtin` | `n/a` | The condition label is never shown. |
 | `delayed_jol` | `cued_recall` | `recall_cue`, `recall_unknown_target`, `recall_entry`, `recall_submit_hint` | Identical typed cued-recall screen. | `W2091832534` | Recall procedure is shared across timing conditions. | `psychopy_builtin` | `n/a` | Prior JOL timing is retained only in data and trigger identity. |
 | `filler_odd` | `filler_problem` | `filler_problem`, `filler_left_label`, `filler_right_label` | Arithmetic equality with separated odd/even key labels. | `W2091832534` | The protocol places a ten-minute unrelated filler before recall; content is unspecified. | `psychopy_builtin` | `n/a` | Parity content is an explicitly documented inference. |
-| `filler_even` | `filler_problem` | `filler_problem`, `filler_left_label`, `filler_right_label` | Same arithmetic display; correct category is even. | `W2091832534` | Same filler-stage evidence as odd problems. | `psychopy_builtin` | `n/a` | Balanced parity follows deterministic generation. |
+| `filler_even` | `filler_problem` | `filler_problem`, `filler_left_label`, `filler_right_label` | Same arithmetic display; correct category is even. | `W2091832534` | Same filler-stage evidence as odd problems. | `psychopy_builtin` | `n/a` | Seeded operands determine parity. Counts can vary. |
 
 Allowed implementation modes used here:
 

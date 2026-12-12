@@ -27,6 +27,7 @@ from psyflow import (
 )
 
 from src import generate_session_plan, reduce_item_rows, run_trial, summarize_items
+from src.utils import validate_profile
 
 
 MODES = ("human", "qa", "sim")
@@ -35,36 +36,6 @@ DEFAULT_CONFIG_BY_MODE = {
     "qa": "config/config_qa.yaml",
     "sim": "config/config_scripted_sim.yaml",
 }
-
-
-def _deep_merge(base: dict[str, Any], override: dict[str, Any]) -> dict[str, Any]:
-    merged = dict(base)
-    for key, value in override.items():
-        if isinstance(value, dict) and isinstance(merged.get(key), dict):
-            merged[key] = _deep_merge(merged[key], value)
-        else:
-            merged[key] = value
-    return merged
-
-
-def _load_profile_config(root: Path, config_path: Path) -> dict[str, Any]:
-    profile = load_config(str(config_path))
-    extends = (profile.get("raw") or {}).get("extends")
-    if not extends:
-        return profile
-    base = load_config(str((config_path.parent / str(extends)).resolve()))
-    merged_raw = _deep_merge(base["raw"], profile["raw"])
-    merged_raw.pop("extends", None)
-    merged = dict(base)
-    merged["raw"] = merged_raw
-    merged["task_config"] = {**base["task_config"], **profile["task_config"]}
-    if profile["stim_config"]:
-        merged["stim_config"] = profile["stim_config"]
-    if profile["trigger_config"]:
-        merged["trigger_config"] = profile["trigger_config"]
-    if profile["subform_config"]["subinfo_fields"]:
-        merged["subform_config"] = profile["subform_config"]
-    return merged
 
 
 def _show_screen(
@@ -144,7 +115,8 @@ def _metric(value: Any, *, percent: bool = False) -> str:
 
 def run(options: TaskRunOptions) -> None:
     root = Path(__file__).resolve().parent
-    config = _load_profile_config(root, Path(options.config_path))
+    config = load_config(str(options.config_path))
+    validate_profile(config["raw"], options.mode)
     output_dir, scope, context = None, nullcontext(), None
     if options.mode in ("qa", "sim"):
         context = context_from_config(task_dir=root, config=config, mode=options.mode)
@@ -160,6 +132,9 @@ def run(options: TaskRunOptions) -> None:
 
         settings = TaskSettings.from_dict(config["task_config"])
         settings.add_subinfo(subject)
+        settings.run_mode = options.mode
+        settings.synthetic_fixture = options.mode != "human"
+        settings.schedule_seed = int(settings.plan_seed) ^ int(settings.overall_seed)
         if output_dir is not None:
             output_dir.mkdir(parents=True, exist_ok=True)
             settings.save_path = str(output_dir)
@@ -179,7 +154,6 @@ def run(options: TaskRunOptions) -> None:
         settings.save_to_json()
 
         materials = yaml.safe_load((root / "assets" / "word_pairs.yaml").read_text(encoding="utf-8"))
-        session_seed = int(settings.plan_seed) ^ int(settings.overall_seed)
         plan = generate_session_plan(
             practice_pairs=materials["practice"],
             scored_pairs=materials["scored"],
@@ -188,7 +162,7 @@ def run(options: TaskRunOptions) -> None:
             pairs_per_block=int(settings.pairs_per_block),
             filler_trials=int(settings.filler_trials),
             filler_keys=dict(settings.filler_keys),
-            seed=session_seed,
+            seed=settings.schedule_seed,
         )
 
         triggers.send(settings.triggers.get("experiment_start"))
@@ -293,8 +267,14 @@ def run(options: TaskRunOptions) -> None:
             )
         )
 
+        for row in stage_rows:
+            row["condition"] = row["condition_id"]
         item_rows = reduce_item_rows(stage_rows)
+        if len(item_rows) != settings.scored_pairs:
+            raise ValueError("Reduced item count differs from the scheduled pair count")
         summary = summarize_items(item_rows)
+        summary["session"] = {field: item_rows[0][field] for field in
+                              ("subject_id", "schedule_seed", "run_mode", "synthetic_fixture")}
         result_path = Path(settings.res_file)
         stage_path = result_path.with_name(f"{result_path.stem}_stages.csv")
         summary_path = result_path.with_name(f"{result_path.stem}_summary.json")
